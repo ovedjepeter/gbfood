@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173d2d" />
+    <meta
+      name="description"
+      content="Shop fresh groceries, Nigerian food essentials, snacks and drinks at GB'S FOOD & SURPRISE HUB."
+    />
+    <title>GB'S FOOD & SURPRISE HUB | Fresh Finds, Happy Moments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      Fresh groceries. Thoughtful surprises. Delivered with care.
+      <span>✦</span> Shop with GB'S today
+    </div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="GB'S Food and Surprise Hub home"
+        ><span class="brand-mark">GB<span>✦</span></span
+        ><span class="brand-name"
+          >GB'S FOOD <small>& SURPRISE HUB</small></span
+        ></a
+      >
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">Home</a><a href="#shop">Shop</a
+        ><a href="#gallery">Gallery</a><a href="#about">Our Story</a
+        ><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-button" id="openCart" aria-label="Open shopping cart">
+        Cart <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-photo"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <span class="eyebrow light"
+            >GOOD FOOD · GOOD VIBES · GREAT SURPRISES</span
+          >
+          <h1>Fresh finds.<br /><em>Happy moments.</em></h1>
+          <p>
+            Your neighbourhood hub for quality Nigerian foodstuff, everyday
+            supermarket essentials and thoughtful surprise packages.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#shop"
+              >Shop groceries <span>→</span></a
+            ><a class="text-link" href="#surprises">Explore surprises ↗</a>
+          </div>
+          <div class="hero-note">
+            <span>✦</span> Carefully selected. Packed with love.
+          </div>
+        </div>
+        <div class="hero-stamp">
+          <strong>FRESH</strong><span>for your<br />every day</span><b>✳</b>
+        </div>
+      </section>
+
+      <section class="trust-strip">
+        <div><b>✳</b><span>Quality you can trust</span></div>
+        <div><b>♧</b><span>Fresh food essentials</span></div>
+        <div><b>♡</b><span>Surprises made special</span></div>
+        <div><b>➜</b><span>Easy WhatsApp ordering</span></div>
+      </section>
+
+      <section class="section shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">THE GB'S MARKET</span>
+            <h2>Stock up on the <em>good stuff.</em></h2>
+            <p>Everyday favourites and kitchen must-haves, all in one place.</p>
+          </div>
+          <a class="under-link" href="#shop">Explore the market ↗</a>
+        </div>
+        <div class="shop-tools">
+          <label class="search-box"
+            ><span>⌕</span
+            ><input
+              id="searchInput"
+              type="search"
+              placeholder="Search rice, oil, drinks..."
+              aria-label="Search products"
+          /></label>
+          <div class="category-list" id="categoryList">
+            <button class="category active" data-category="All">
+              All items</button
+            ><button class="category" data-category="Staples">Foodstuff</button
+            ><button class="category" data-category="Proteins">Proteins</button
+            ><button class="category" data-category="Drinks">Drinks</button
+            ><button class="category" data-category="Snacks">Snacks</button
+            ><button class="category" data-category="Fresh">
+              Fresh produce
+            </button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="catalog-note">
+          Prices shown are sample prices. Confirm current price and availability
+          with us on WhatsApp.
+        </p>
+      </section>
+
+      <section class="surprise-band" id="surprises">
+        <div class="surprise-image"></div>
+        <div class="surprise-copy">
+          <span class="eyebrow light">MAKE THEIR DAY</span>
+          <h2>A little surprise<br />goes a <em>long way.</em></h2>
+          <p>
+            Build a thoughtful food hamper for birthdays, celebrations,
+            thank-yous and just-because moments.
+          </p>
+          <button class="btn btn-light" id="surpriseOrder">
+            Create a surprise hamper <span>→</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="gallery">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">A TASTE OF OUR WORLD</span>
+            <h2>Fresh, colourful, <em>delicious.</em></h2>
+            <p>A peek at the good things we love.</p>
+          </div>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-large">
+            <img
+              loading="lazy"
+              src="/image.png"
+              alt="Fresh colourful salad bowl"
+            />
+            <figcaption>Fresh choices, every day</figcaption>
+          </figure>
+          <figure>
+            <img
+              loading="lazy"
+              src="/WhatsApp Image 2026-12-15 at 20.36.58.jpeg"
+              alt="Healthy fresh vegetables"
+            />
+            <figcaption>Surprise HUB</figcaption>
+          </figure>
+          <figure>
+            <img
+              loading="lazy"
+              src="/WhatsApp Image 2026-12-15 at 20.36.59.jpeg"
+              alt="Fresh meal ingredients"
+            />
+            <figcaption>Made for your kitchen</figcaption>
+          </figure>
+          <figure>
+            <img
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=85"
+              alt="Healthy food spread"
+            />
+            <figcaption>Good food, good mood</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="about-art">
+          <img
+            loading="lazy"
+            src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=85"
+            alt="Fresh produce at a grocery market"
+          /><span class="round-seal">GOODNESS<br />IN EVERY<br />CHOICE ✦</span>
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow">MORE THAN A SHOP</span>
+          <h2>Your everyday hub<br />for <em>good living.</em></h2>
+          <p>
+            At GB'S FOOD & SURPRISE HUB, we believe good food brings people
+            together. We're here to make shopping for your home simpler,
+            brighter and more enjoyable — from pantry staples and fresh picks to
+            gifts that make someone smile.
+          </p>
+          <div class="about-points">
+            <span>✓ Thoughtfully selected essentials</span
+            ><span>✓ Friendly, personal service</span
+            ><span>✓ Easy ordering and enquiries</span>
+          </div>
+          <a class="btn btn-green" href="#contact"
+            >Get in touch <span>→</span></a
+          >
+        </div>
+      </section>
+
+      <section class="section reviews-section" id="reviews">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">KIND WORDS</span>
+            <h2>Good people. <em>Good experiences.</em></h2>
+            <p>We're happiest when your home and loved ones are happy.</p>
+          </div>
+        </div>
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              “The ordering process was so easy and the items were packed
+              neatly. I'll definitely shop here again.”
+            </p>
+            <div class="review-person">
+              <span class="avatar">AO</span>
+              <div><b>Amaka O.</b><small>Happy customer</small></div>
+            </div>
+          </article>
+          <article class="review-card featured">
+            <div class="stars">★★★★★</div>
+            <p>
+              “I ordered a surprise food pack for my sister and she absolutely
+              loved it. Such a lovely idea!”
+            </p>
+            <div class="review-person">
+              <span class="avatar">EK</span>
+              <div><b>Emeka K.</b><small>Surprise hamper customer</small></div>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              “Great variety for everyday kitchen shopping. The team was helpful
+              when I needed to confirm prices.”
+            </p>
+            <div class="review-person">
+              <span class="avatar">TO</span>
+              <div><b>Tomi O.</b><small>Regular shopper</small></div>
+            </div>
+          </article>
+        </div>
+        <p class="review-note">
+          Sample testimonials for layout preview — replace with genuine customer
+          feedback before publishing.
+        </p>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div>
+          <span class="eyebrow light">LET'S MAKE SHOPPING EASY</span>
+          <h2>
+            Your next favourite<br />shop is just a <em>message away.</em>
+          </h2>
+          <p>
+            Ask about availability, request a hamper or send us your shopping
+            list.
+          </p>
+        </div>
+        <a class="btn btn-gold" id="contactWhatsapp" href="#"
+          >Chat with us on WhatsApp <span>↗</span></a
+        >
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#home"
+        ><span class="brand-mark">GB<span>✦</span></span
+        ><span class="brand-name"
+          >GB'S FOOD <small>& SURPRISE HUB</small></span
+        ></a
+      >
+      <p>Fresh finds. Happy moments.</p>
+      <div class="footer-links">
+        <a href="#shop">Shop</a><a href="#gallery">Gallery</a
+        ><a href="#about">Our story</a><a href="#contact">Contact</a>
+      </div>
+      <small
+        >© <span id="year"></span> GB'S FOOD & SURPRISE HUB. All rights
+        reserved.</small
+      >
+    </footer>
+
+    <a
+      class="floating-whatsapp"
+      id="floatingWhatsapp"
+      href="#"
+      aria-label="Chat with GB'S on WhatsApp"
+      ><span>◔</span><b>WhatsApp</b></a
+    >
+
+    <div class="overlay" id="cartOverlay"></div>
+    <aside
+      class="cart-drawer"
+      id="cartDrawer"
+      aria-label="Shopping cart"
+      aria-hidden="true"
+    >
+      <div class="drawer-head">
+        <div>
+          <span class="eyebrow">YOUR BAG</span>
+          <h3>Shopping cart <span id="drawerCount">(0)</span></h3>
+        </div>
+        <button class="close-drawer" id="closeCart" aria-label="Close cart">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="empty-cart">
+          <span>🛍</span><b>Your basket is waiting</b>
+          <p>Add something lovely from our market.</p>
+        </div>
+      </div>
+      <div class="cart-footer">
+        <div class="subtotal">
+          <span>Estimated subtotal</span><b id="cartTotal">₦0</b>
+        </div>
+        <small>Delivery fee and final prices are confirmed on WhatsApp.</small
+        ><button class="btn btn-green checkout-btn" id="checkoutBtn">
+          Order via WhatsApp <span>→</span>
+        </button>
+      </div>
+    </aside>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="/Script.js"></script>
+  </body>
+</html>
