@@ -1,6 +1,6 @@
 // GB'S FOOD & SURPRISE HUB
 // Replace with your real WhatsApp number
-const WHATSAPP_NUMBER = '2348000000000';
+const WHATSAPP_NUMBER = '2349031427469';
 
 const money = (value) =>
   new Intl.NumberFormat('en-NG', {
@@ -116,7 +116,7 @@ function closeCart() {
 }
 
 function whatsapp(message) {
-  if (WHATSAPP_NUMBER === '2348149926924') {
+  if (WHATSAPP_NUMBER === '2349031427469') {
     showToast('Please add your WhatsApp number in script.js.');
     return;
   }
